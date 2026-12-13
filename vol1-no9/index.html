@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fat Happy Baby Productions. Vol. 1 No. 9. My Little Pumpkin: a quiet grief-horror about a father, a daughter who is not there, and a Halloween night that counts out loud.">
+    <title>FHBP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+
+    <!--
+        VOL. 1 NO. 9 — STANDARD ISSUE (full issue).
+        Backfill (Oct 31 2026). The quiet one. A father spends Halloween
+        with the daughter he does not have anymore. Grief horror. Per
+        Sean's own verdict: FHBP's best film.
+
+        LOCKED SECTIONS (2026-12-13) — ALL SECTIONS LOCKED, issue is final.
+        Full-issue lock means no in-place edits without unlocking:
+          - Masthead + both paginators
+          - Poster band (section.movie-cover)
+          - Opening department stack: Headline, Dek, Note From FHBP,
+            Standards Updates, Secret Weapon, Subscribe
+          - Most Popular Films aside (films list + To Our Fans note)
+          - Interview (titleband, standfirst, 3-col Q&A, hero + 3 inline
+            figs including the calendar col 2 → col 3 move)
+          - Keeper (host intro, 3-paragraph Tales-from-Crypt framing;
+            poem-review scrapped in favor of a making-of-as-horror pivot)
+          - Letters (4 short letters, short catch-22 replies, no "Dear X"
+            salutations)
+        Footer chrome stays locked at the project level.
+
+        THREE EDITORIAL THREADS woven across the issue chrome:
+          1. Film as art         -> Headline, dek, Q&A reveal pairs, Keeper dances
+          2. Making-of chaos     -> Secret Weapon, Q&A middle, Letter 2 rebound
+          3. Contest snub        -> Note From FHBP, Q&A closer, Letters 1/3/4
+
+        Image inventory (5 images total):
+          - images/pumpkin-poster.png                 (poster band)
+          - images/col1-2-father-pumkin-carving.png   (interview hero, cols 1+2)
+          - images/col1-father-daughter.png     (inline fig, col 1)
+          - images/col2-stepping.png            (inline fig, col 2)
+          - images/col2-father-calendar.png     (inline fig, col 3 - moved here from col 2 in draft 2)
+    -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar" aria-label="Site top bar">
+        <div class="topbar__left">
+            <a class="topbar__brand" href="../index.html">FHBP</a>
+            <p class="topbar__tagline">WE MAKE INDIE FILMS</p>
+        </div>
+        <ul class="topbar__links">
+            <li><a href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">YOUTUBE</a></li>
+            <li><a href="https://www.instagram.com/Fat_Happy_Baby_Productions/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+            <li><a href="mailto:fathappybaby112@gmail.com">EMAIL</a></li>
+            <li><a href="https://linktr.ee/FatHappyBabyProductions" target="_blank" rel="noopener">LINKTREE</a></li>
+        </ul>
+    </header>
+
+    <!-- Masthead / volume line. Backfill granularity: Month Year only. -->
+    <p class="masthead" aria-label="Issue line">VOLUME 1 &middot; NO. 9 &middot; OCTOBER 2026 &middot; FREE (TREATS INCLUDED)</p>
+
+    <nav class="issuenav issuenav--top" aria-label="Issue navigation">
+        <a href="../vol1-no8/">No. 8 &lt;</a>
+        <a href="../vol1-no11/">&gt; No. 11</a>
+    </nav>
+
+    <!-- Movie-cover band. -->
+    <section class="movie-cover" aria-label="My Little Pumpkin poster">
+        <img src="images/pumpkin-poster.png"
+             alt="My Little Pumpkin. A Fat Happy Baby Productions short film. Written and directed by Shane Campbell. LA 48 Hour Global Horror/Fantasy, October 31, 2026."
+             class="movie-cover__poster">
+    </section>
+
+    <main class="cover">
+        <div class="cover__hero">
+            <!-- Opening departments: headline + dek, then the recurring
+                 departments. Company wordmark dropped on interior issues;
+                 the masthead line and the home page carry FHBP identity. -->
+            <p class="issue-headline">Carving Out My Little Pumpkin</p>
+            <p class="issue-dek">A father goes trick-or-treating with his daughter, kind of. Its a straight piece. The jury missed the point distracted by poor animation, but we digress.</p>
+
+            <section class="about">
+                <h2 class="about__heading">Note From FHBP</h2>
+                <p class="about__mood">quiet this time</p>
+                <p class="about__body">FHBP is about to say something out of character. Shane made our best film. We know it. The jury did not look at it.</p>
+                <p class="about__body">The movie, titled My Little Pumpkin, was nominated for Best Poster. It did not win Best Poster. Best Film went to a body-snatch piece. Lead Actor runner up went to a cat. Just to be clear, the actor considered second best in this festival was found to be an animal that meows.</p>
+                <p class="about__body">We maintain our non-bias journalist integrity even though this festival judging sucked hard.</p>
+
+                <h2 class="about__heading">Standards Updates</h2>
+                <p class="about__intro">Revised again. Effective now, every FHBP film must include:</p>
+                <ol class="about__list">
+                    <li><strong class="about__lead">The dog is back. The dog lives.</strong></li>
+                    <li><strong class="about__lead">No sheets. Should have forced the girl to wear them.</strong></li>
+                    <li><strong class="about__lead">No Blood, except in the father's grief.</strong></li>
+                    <li><strong class="about__lead">Limbs are removed, namely the brain.</strong></li>
+                    <li><strong class="about__lead">Tables are back and have pumpkins on them.</strong></li>
+                    <li><strong class="about__lead">One child actor, now a teen, and with teen angst.</strong></li>
+                </ol>
+
+                <h2 class="about__heading">Secret Weapon</h2>
+                <p class="about__body">Behind every FHBP picture is <strong class="about__lead">Sean Dog</strong>: writer, producer, webdev. He was loyal to the crew gang when the turf war broke out during this shoot. Read about it below.</p>
+
+                <h2 class="about__heading">Subscribe</h2>
+                <p class="about__body">Hand over your email. We will send you quiet notes about pumpkin films. You may unsubscribe on October 31, which comes once a year.</p>
+            </section>
+        </div>
+
+        <!--
+            Most Popular Films panel. Inherited from no4 unchanged (per SOP
+            §4.5, the rail is evergreen and not bound by issue date).
+            Visible cards: Junk Haulers, Lord of the Undead, Rubber Head,
+            Unicorn Warrior. The other 5 films remain HTML-commented.
+            To Our Fans note teases no10 Stages / Cannes (Nov 14 2026 — the
+            chronologically next film from Oct 31 2026's vantage point).
+        -->
+        <aside class="latest" aria-labelledby="latest-heading">
+            <h2 id="latest-heading" class="latest__heading">Our Most Popular Films</h2>
+
+            <!--
+                Horror-red "To Our Fans" apology block. Teases the next
+                release (Stages / Cannes, Nov 14 2026). Baby metaphor per
+                SOP convention.
+            -->
+            <div class="latest__note" role="note" aria-label="Note to fans">
+                <p class="latest__note-label">To Our Fans</p>
+                <p class="latest__note-body">Our next picture is someone else's picture as they make a bid for Cannes. It's a found-footage witch-blair play where Shane plays a witch extra in between his gofer duties.</p>
+                <p class="latest__note-body">Updates to follow.</p>
+                <p class="latest__note-sd">&mdash; SD</p>
+            </div>
+
+            <ul class="latest__list">
+                <!-- 9. My Little Pumpkin — jack-o-lantern sprite (link goes to channel for now — movie not released yet) [HIDDEN] -->
+                <!--
+<li>
+                    <a class="latest__card latest__card--expanded" href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">
+                        <div class="latest__card__top">
+                            <span class="latest__title">My Little Pumpkin</span>
+                            <span class="latest__tag">FULL FILM</span>
+                            <span class="latest__arrow" aria-hidden="true">&gt;</span>
+                        </div>
+                        <p class="latest__summary">A father has been waiting 365 days to see his daughter and take her trick or treating.</p>
+                        <p class="latest__meta">Oct. 31, 2026 &middot; Online Release &middot; General 48 Hr Horror</p>
+                    </a>
+                </li>
+-->
+
+                <!-- 8. Junk Haulers -->
+                <li>
+                    <a class="latest__card" href="https://youtu.be/mEnn8HIKH_A" target="_blank" rel="noopener">
+                        <p class="latest__kicker">
+                            <span>Full Film</span>
+                            <span class="latest__kicker-arrow" aria-hidden="true">&gt;</span>
+                        </p>
+                        <h3 class="latest__title">Junk Haulers</h3>
+                        <p class="latest__summary">With her boyfriend laid up and rent due, a waitress fills in as helper on Marcos's junk-hauling business and finds the trade is ten percent lifting, ninety percent listening to other people's grief.</p>
+                        <p class="latest__meta">Aug. 12, 2026 &middot; North LA Live Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+
+                <!-- 7. Dust and Reckoning — revolver sprite [HIDDEN] -->
+                <!--
+<li>
+                    <a class="latest__card latest__card--expanded" href="https://youtu.be/TeC0Sqw5HUQ" target="_blank" rel="noopener">
+                        <div class="latest__card__top">
+                            <span class="latest__title">Dust and Reckoning</span>
+                            <span class="latest__tag">FULL FILM</span>
+                            <span class="latest__arrow" aria-hidden="true">&gt;</span>
+                        </div>
+                        <p class="latest__summary">Full summary coming soon.</p>
+                    </a>
+                </li>
+-->
+
+                <!-- 6b. Lord of the Undead -->
+                <li>
+                    <a class="latest__card" href="https://youtu.be/wOD4a1AsMAw" target="_blank" rel="noopener">
+                        <p class="latest__kicker">
+                            <span>Full Film</span>
+                            <span class="latest__kicker-arrow" aria-hidden="true">&gt;</span>
+                        </p>
+                        <h3 class="latest__title">Lord of the Undead</h3>
+                        <p class="latest__summary">After six generations hunting the master vampire, a huntress finally finds the ritual that can finish him, but her solution requires ultimate sacrifice.</p>
+                        <p class="latest__meta">Oct. 23, 2025 &middot; Downtown LA Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+
+                <!-- 5. Ghost in Orion 9 — ghost sprite [HIDDEN] -->
+                <!--
+<li>
+                    <a class="latest__card latest__card--expanded" href="https://youtu.be/ULyuZ7eTPqA" target="_blank" rel="noopener">
+                        <div class="latest__card__top">
+                            <span class="latest__title">Ghost in Orion 9</span>
+                            <span class="latest__tag">FULL FILM</span>
+                            <span class="latest__arrow" aria-hidden="true">&gt;</span>
+                        </div>
+                        <p class="latest__summary">When a daydreaming ten-year-old blasts off in a rocket to a derelict spaceship adrift she becomes the only detective who can solve the murder of its crew.</p>
+                        <p class="latest__meta">Aug. 12, 2025 &middot; Downtown LA Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+-->
+
+                <!-- 4. Lost And Found — magnifying-glass sprite [HIDDEN] -->
+                <!--
+<li>
+                    <a class="latest__card latest__card--expanded" href="https://youtu.be/yN339ushFe0" target="_blank" rel="noopener">
+                        <div class="latest__card__top">
+                            <span class="latest__title">Lost And Found</span>
+                            <span class="latest__tag">FULL FILM</span>
+                            <span class="latest__arrow" aria-hidden="true">&gt;</span>
+                        </div>
+                        <p class="latest__summary">Homicide detectives question reality as they question a 10-yr-old girl found at a crime scene who seems keenly attached to her puppy.</p>
+                        <p class="latest__meta">Nov. 10, 2024 &middot; Downtown LA Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+-->
+
+                <!-- 3. Killing Dragons — dragon-head sprite [HIDDEN] -->
+                <!--
+<li>
+                    <a class="latest__card latest__card--expanded" href="https://youtu.be/L2UykahVvFo" target="_blank" rel="noopener">
+                        <div class="latest__card__top">
+                            <span class="latest__title">Killing Dragons</span>
+                            <span class="latest__tag">FULL FILM</span>
+                            <span class="latest__arrow" aria-hidden="true">&gt;</span>
+                        </div>
+                        <p class="latest__summary">A hosted D&amp;D game of high stakes goes terribly wrong.</p>
+                        <p class="latest__meta">Aug. 2024 &middot; Downtown LA Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+-->
+
+                <!-- 2. Rubber Head -->
+                <li>
+                    <a class="latest__card" href="https://youtu.be/nJDrCf0tXFk" target="_blank" rel="noopener">
+                        <p class="latest__kicker">
+                            <span>Full Film</span>
+                            <span class="latest__kicker-arrow" aria-hidden="true">&gt;</span>
+                        </p>
+                        <h3 class="latest__title">Rubber Head</h3>
+                        <p class="latest__summary">Walter Vergara, a struggling late-night podcaster, is locked in a booth with a button he must keep pressing, or the world ends.</p>
+                        <p class="latest__meta">Oct. 28, 2023 &middot; Downtown LA Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+
+                <!-- 1. Unicorn Warrior -->
+                <li>
+                    <a class="latest__card" href="https://youtu.be/NvP6vjMp8QA" target="_blank" rel="noopener">
+                        <p class="latest__kicker">
+                            <span>Full Film</span>
+                            <span class="latest__kicker-arrow" aria-hidden="true">&gt;</span>
+                        </p>
+                        <h3 class="latest__title">Unicorn Warrior</h3>
+                        <p class="latest__summary">A ten-year old girl must brave the underworld to trick the Gods and save her father from an unknown sickness.</p>
+                        <p class="latest__meta">Aug. 10, 2023 &middot; Downtown LA Regal &middot; LA 48 Hr</p>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="latest__footer">
+                <a class="btn btn--sm" href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">ALL FILMS &nbsp;&gt;</a>
+            </div>
+
+            <!-- Beehiiv subscribe form — bottom of the Most Popular Films aside. -->
+            <div class="subscribe">
+                <script async
+                        src="https://subscribe-forms.beehiiv.com/v3/loader.js"
+                        data-beehiiv-form="a1da26f0-628c-4e11-8700-fe23c46dc58d"></script>
+            </div>
+        </aside>
+    </main>
+
+    <!--
+        Exclusive Interview with FHBP Director (October 2026).
+        Three-column magazine spread with FOUR images (not three).
+        Hero spans cols 1+2. Col 1 carries one inline fig (father-daughter);
+        col 2 carries two inline figs stacked (calendar, then stepping);
+        col 3 is text-only (reveal structure + contest-snub closer).
+    -->
+    <article class="interview" aria-labelledby="interview-heading">
+        <div class="interview__inner">
+
+        <header class="interview__titleband">
+            <h1 id="interview-heading" class="interview__title">Exclusive Interview with FHBP Director</h1>
+            <p class="interview__date">October 2026</p>
+        </header>
+
+        <!--
+            Three-column body.
+              row 1: hero image spans col 1+2, col 3 text starts at top
+              row 2: col 1 text continues under hero; col 2 text continues under hero;
+                     col 3 is the same element from row 1, spanning both rows.
+            Four images total: hero + inline col 1 + two inline col 2.
+        -->
+        <div class="interview__grid">
+
+            <figure class="interview__hero">
+                <img src="images/col1-2-father-pumkin-carving.png"
+                     alt="The father at a table with a large pumpkin and a small pumpkin and a stainless steel canister wrapped in plastic. He is carving the big pumpkin with a saw and a drill while talking to a daughter we never see."
+                     class="interview__hero-img">
+            </figure>
+
+            <!-- Col 3: starts at top of grid, spans both rows. 1 inline fig (calendar — moved here from col 2 in draft 2). -->
+            <div class="interview__col interview__col--3">
+
+                <p class="interview__qa"><strong>SD:</strong> She is the whole film.</p>
+                <p class="interview__qa"><strong>SC:</strong> 100 percent. Which made it hard, since she quit and walked off about six times.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> And it was loud there, because of the party. You kept yelling for quiet on set.</p>
+                <p class="interview__qa"><strong>SC:</strong> They were very misbehaved considering their party was on my movie set. We threw out every frame of sound and rebuilt it in post.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> Group B this competition. Step down from Group A.</p>
+                <p class="interview__qa"><strong>SC:</strong> Its randomly assigned. Means nothing.</p>
+                <p class="interview__qa"><strong>SD:</strong> I thought it indicated how well you did.</p>
+                <p class="interview__qa"><strong>SC:</strong> Why would you think that.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> And you were nominated for Poster.</p>
+                <p class="interview__qa"><strong>SC:</strong> Snubbed. They threw us a bone. They hated us.</p>
+
+                <figure class="interview__inline-fig">
+                    <img src="images/col2-father-calendar.png"
+                         alt="The father at a wall calendar after bringing the jar back to the freezer. Every day of the year is crossed off. He crosses off Halloween and bangs the wall.">
+                </figure>
+
+                <p class="interview__qa"><strong>SD:</strong> What would you do different.</p>
+                <p class="interview__qa"><strong>SC:</strong> Our oringinal idea was a dog taking a dump. Since they gave runner up for lead to a cat, I think it would have played.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> You paid $200 entry for this?</p>
+                <p class="interview__qa"><strong>SC:</strong> <i>...no response...</i></p>
+
+                <p class="interview__qa"><strong>SD:</strong> Back to rom-cons like the Junk Haulers movie.</p>
+                <p class="interview__qa"><strong>SC:</strong> That wasnt a rom con. That was a fish out of water.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> What's next.</p>
+                <p class="interview__qa"><strong>SC:</strong> A small festival. Really just a few dudes with a youtube channel. Maybe we do the dog dumping.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> Last word.</p>
+                <p class="interview__qa"><strong>SC:</strong> When the director say quiet on set, you should be quiet, even if you are there for a Haloween party.</p>
+
+                <p class="interview__signoff">&mdash; SD</p>
+            </div>
+
+            <!-- Col 1: text starts BELOW the hero (row 2). 1 inline fig. -->
+            <div class="interview__col interview__col--1">
+                <p class="interview__intro">
+                    <em>Shane Campbell on the record about My Little Pumpkin, an October 2026 LA 48 Hour Global Horror/Fantasy shot on Haloween in the middle of a house party he had not planned for. Its five minutes, has a father, a dog, a canister in the freezer, a masked child, a newspaper on the table. No gore in frame. Sean Dog asked Shane to defend it.</em>
+                </p>
+
+                <p class="interview__qa"><strong>SD:</strong> Why did you make a good film this time.</p>
+                <p class="interview__qa"><strong>SC:</strong> Yes we did.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> Walk us through.</p>
+                <p class="interview__qa"><strong>SC:</strong> This guy waits 365 days to revive his daughter and be with her for 15 minutes, then put her away and have to wait another year. Its a gut wrench.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> 15 mins. Once per year. Why.</p>
+                <p class="interview__qa"><strong>SC:</strong> The brain only works for a small period of time. Haloween is the one night of the year a walking-dead daughter can fit in.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> Sad film.</p>
+                <p class="interview__qa"><strong>SC:</strong> Yes.</p>
+
+                <figure class="interview__inline-fig">
+                    <img src="images/col1-father-daughter.png"
+                         alt="The father walking down the sidewalk holding the masked girl's hand. She carries an empty trick-or-treat pumpkin bucket."
+                         style="max-height: 310px;">
+                </figure>
+            </div>
+
+            <!-- Col 2: text starts BELOW the hero (row 2). 1 inline fig (stepping). Calendar fig moved to col 3 in draft 2. -->
+            <div class="interview__col interview__col--2">
+                <p class="interview__qa"><strong>SD:</strong> What is in the canister.</p>
+                <p class="interview__qa"><strong>SC:</strong> Dont make me say it.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> The brain.</p>
+                <p class="interview__qa"><strong>SC:</strong> The brain.</p>
+                <p class="interview__qa"><strong>SD:</strong> The shoot was a disaster.</p>
+                <p class="interview__qa"><strong>SC:</strong> Yes.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> Your wife threw a party in the house.</p>
+                <p class="interview__qa"><strong>SC:</strong> She had the right. Its 50 percent hers. Which she was clear about in the middle of our Scene 3. Her friends had the right too. They told us this during Scene 4,5, and 6. We filmed around them, over them, and through them.</p>
+                
+                <figure class="interview__inline-fig">
+                    <img src="images/col2-stepping.png"
+                         alt="Zoom on the masked girl's feet as she stumbles up to the front door of a neighbor's house, trick-or-treat bucket in one hand.">
+                </figure>
+
+                <p class="interview__qa"><strong>SD:</strong> They walked through your shots.</p>
+                <p class="interview__qa"><strong>SC:</strong> If I was in the garage they were in the garage. If I was outside they were outside.</p>
+
+                <p class="interview__qa"><strong>SD:</strong> But you clearly asked and reserved the house for the shoot.</p>
+                <p class="interview__qa"><strong>SC:</strong> <em>&hellip;no response&hellip;</em></p>
+
+                <p class="interview__qa"><strong>SD:</strong> Your daughter quit.</p>
+                <p class="interview__qa"><strong>SC:</strong> Technically she never started. This shoot becamed a division of two gangs: film vs party. My daughter joined the party gang.</p>
+            </div>
+
+        </div>
+        </div>
+    </article>
+
+    <!--
+        The Keeper. Repurposed from critic to host for this issue —
+        a Tales-From-The-Crypt-style intro to the whole piece instead
+        of a review poem. Section length halved. Horror-red styling
+        inherited from the stylesheet. No em dashes in the body; only
+        in the sign-off.
+    -->
+    <section class="keeper" aria-labelledby="keeper-heading">
+        <div class="keeper__inner">
+
+            <header class="keeper__titleband">
+                <h2 id="keeper-heading" class="keeper__title">
+                    <span class="keeper__dept">The Keeper Presents:</span>
+                    <span class="keeper__film">My Little Pumpkin</span>
+                </h2>
+            </header>
+
+            <p class="keeper__intro">Heh-heh-heh! Kids and inmates, I have a fun one for you tonight. Not the picture. The picture is below. Tonight's horror is how it got made.</p>
+
+            <p class="keeper__stanza">Picture the set. A Frankenstein movie about a father and a jar in the freezer. A director whisper-yelling QUIET ON SET for the hundredth time while his teenage lead refuses to put on her makeup because she has not eaten in three days. A wife throwing a Halloween party in the same house her husband is trying to shoot a sad man in grief. The party hits the set like a car stuck on train tracks. BEEP. BEEP. &ldquo;Out of the way, I need a beer from the garage, even though you are shooting there.&rdquo;</p>
+
+            <p class="keeper__stanza">Watch a 48-hour film shoot get run over by a Halloween party in real time. Grab something warm. Let's take a peek.</p>
+
+            <p class="keeper__sd">&mdash; The Keeper</p>
+
+        </div>
+    </section>
+
+    <!--
+        Letters to the Editor. Four letters, mixed register and intensity
+        per the letters style guide. Mix:
+          1. Marco (Méliès Representative) — art-cinema praise of the reveal
+          2. Deborah (Horror Mom, recurring) — confused by the quiet
+          3. Cindy "Chainsaw" K. (recurring) — unhinged contest-snub rage
+          4. D. Reeves (48 Hour Finalist, recurring) — condescending defense
+             of the jury's call, implicit attack on the film
+    -->
+    <section class="letters" aria-labelledby="letters-heading">
+        <div class="letters__inner">
+        <h2 id="letters-heading" class="letters__heading">Letters to FHBP</h2>
+        <p class="letters__motto">This is not customer service. This is the defense of independent thinking.</p>
+
+        <div class="letters__items">
+            <article class="letters__item">
+                <p class="letters__marker">Letter 1</p>
+                <p class="letters__label">Concerned Writer <em>(Méliès Representative)</em></p>
+                <div class="letters__letter">
+                    <p>Was it horror or melodrama. I don't go to a horror festival to see Bridges Over Madison County.</p>
+                </div>
+                <p class="letters__signer">Marco Fonseca<br>São Paulo, Brazil<br><span class="letters__medium">via Letterboxd review</span></p>
+
+                <p class="letters__label letters__label--reply">FHBP</p>
+                <div class="letters__reply">
+                    <p>There is a brain in a jar. That is horror. Check your genre definitions.</p>
+                </div>
+                <p class="letters__sd">&mdash; SD</p>
+            </article>
+
+            <article class="letters__item">
+                <p class="letters__marker">Letter 2</p>
+                <p class="letters__label">Concerned Writer <em>(Third Letter)</em></p>
+                <div class="letters__letter">
+                    <p>I saw the festival. The Baby got robbed. File a protest. At minimium, baby should stand on the podium for best movie, sound, editing.</p>
+                </div>
+                <p class="letters__signer">Deborah Lantz, mother of three<br>Grand Rapids, MI<br><span class="letters__medium">via email</span></p>
+
+                <p class="letters__label letters__label--reply">FHBP</p>
+                <div class="letters__reply">
+                    <p>Thank you for the support.</p>
+                </div>
+                <p class="letters__sd">&mdash; SD</p>
+            </article>
+
+            <article class="letters__item">
+                <p class="letters__marker">Letter 3</p>
+                <p class="letters__label">Concerned Writer <em>(Reinstate The Nominations)</em></p>
+                <div class="letters__letter">
+                    <p>The jury is RIGGED. I want a recount.</p>
+                </div>
+                <p class="letters__signer">Cindy "Chainsaw" K.<br>Austin, TX<br><span class="letters__medium">via Fangoria forum thread</span></p>
+
+                <p class="letters__label letters__label--reply">FHBP</p>
+                <div class="letters__reply">
+                    <p>A recount requires a count. There was not one.</p>
+                </div>
+                <p class="letters__sd">&mdash; SD</p>
+            </article>
+
+            <article class="letters__item">
+                <p class="letters__marker">Letter 4</p>
+                <p class="letters__label">Concerned Writer <em>(The Finals Spoke)</em></p>
+                <div class="letters__letter">
+                    <p>The CALENDAR. So this guy is crossing off each day for 365 days in order to Frankenstien his kid. There has to be a better way.</p>
+                </div>
+                <p class="letters__signer">D. Reeves, 48 Hour Finalist<br>Portland, OR<br><span class="letters__medium">via LinkedIn DM</span></p>
+
+                <p class="letters__label letters__label--reply">FHBP</p>
+                <div class="letters__reply">
+                    <p>The better way is to not lose the kid in the first place.</p>
+                </div>
+                <p class="letters__sd">&mdash; SD</p>
+            </article>
+        </div>
+        </div>
+    </section>
+
+    <nav class="issuenav issuenav--bottom" aria-label="Issue navigation">
+        <a href="../vol1-no8/">No. 8 &lt;</a>
+        <a href="../vol1-no11/">&gt; No. 11</a>
+    </nav>
+
+    <footer class="footer" aria-label="Site footer">
+        <p class="footer__satire"><strong>Disclaimer:</strong> This publication is a work of satire and parody. All persons, characters, teams, production companies, films, titles, and quotations depicted herein are fictitious or are used in a fictionalized, parodic manner for the purposes of commentary and humor. Names have been invented or altered; any resemblance to actual persons, living or dead, or to actual companies, teams, films, or events is coincidental or is intended as protected parody and commentary. Any references to real festivals, competitions, or organizations are nominative, used for identification and commentary only, and imply no affiliation with, sponsorship by, or endorsement from those entities. Nothing herein is a statement of fact about any real person or entity.</p>
+        <p class="footer__copyright">&copy; Fat Happy Baby Productions</p>
+        <ul class="footer__links">
+            <li><a href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">YOUTUBE</a></li>
+            <li><a href="https://www.instagram.com/Fat_Happy_Baby_Productions/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+            <li><a href="mailto:fathappybaby112@gmail.com">EMAIL</a></li>
+            <li><a href="https://linktr.ee/FatHappyBabyProductions" target="_blank" rel="noopener">LINKTREE</a></li>
+        </ul>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script type="text/javascript" async
+            src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>
