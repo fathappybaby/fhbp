@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FHBP Creates Live — An Oxnard Christmas · Scene 01 · The Kitchen Island (v1). Christmas Eve. Single Parent approaches Host Girl at the kitchen island about the unpaid invoice.">
+    <title>Scene 01 &middot; The Kitchen Island &middot; An Oxnard Christmas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+
+    <!--
+        SCENE page for An Oxnard Christmas · Scene 01 · The Kitchen Island · v1.
+
+        Every scene page carries:
+          - The hub meta line (FHBP Creates Live · The Fargo Engine · v001)
+          - The game's title + logline (shared across the hub and every scene)
+          - A scene-specific header (number + title + frame)
+          - The character-network diagram with THIS scene's blood-red
+            active-beat edge pointing from the initiator to the approached
+          - The scene narrative
+          - The branching option cards (A/B/C)
+          - A back link to the hub
+
+        When a scene ships a new version, this filename bumps
+        (scene1-v2.html, scene1-v3.html …) and the Scenes index on
+        main.html points at the latest.
+
+        Sibling pages:
+          - main.html (hub — setup, objects, locations, scene index)
+    -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar" aria-label="Site top bar">
+        <div class="topbar__left">
+            <a class="topbar__brand" href="../../index.html">FHBP</a>
+            <p class="topbar__tagline">WE MAKE INDIE FILMS</p>
+        </div>
+        <ul class="topbar__links">
+            <li><a href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">YOUTUBE</a></li>
+            <li><a href="https://www.instagram.com/Fat_Happy_Baby_Productions/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+            <li><a href="mailto:fathappybaby112@gmail.com">EMAIL</a></li>
+            <li><a href="https://linktr.ee/FatHappyBabyProductions" target="_blank" rel="noopener">LINKTREE</a></li>
+        </ul>
+    </header>
+
+    <main class="cl-main">
+
+        <!-- Scene header — this page's identifier. Number + title + frame line. First content block on the page. -->
+        <section class="cl-scene-header" aria-label="Scene header">
+            <p class="cl-scene-header__eyebrow">An Oxnard Christmas : Scene 01 &middot; v1</p>
+            <h2 class="cl-scene-header__title">The Kitchen Island</h2>
+            <p class="cl-scene-header__frame">Open scene &middot; Christmas Eve</p>
+        </section>
+
+        <!--
+            Character network diagram.
+            Blood-red arrow from Single Parent to Host Girl shows THIS
+            scene's active beat. Setup edges (6) stay as backstory.
+            1400x1050 viewBox; scales to viewport.
+        -->
+        <section class="cl-diagram" aria-label="Character network diagram">
+
+            <svg class="cl-diagram__svg" viewBox="0 0 1400 1050" role="img" aria-labelledby="diagram-title diagram-desc">
+                <title id="diagram-title">An Oxnard Christmas character network &mdash; Scene 01 active beat</title>
+                <desc id="diagram-desc">Eight character nodes connected by six labeled setup relationships. A blood-red arrow from Single Parent to Host Girl marks the currently playing Scene 01 beat at the kitchen island. Dog floats near the Christmas tree with no edges.</desc>
+
+                <defs>
+                    <marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#101010" />
+                    </marker>
+                    <marker id="arrow-blood" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b0a0a" />
+                    </marker>
+                </defs>
+
+                <g class="cl-edges">
+
+                    <line x1="610" y1="200" x2="1030" y2="200" class="cl-edge cl-edge--thick" />
+                    <text class="cl-edge__label" text-anchor="middle" x="820" y="115">
+                        <tspan x="820" dy="0">Married.</tspan>
+                        <tspan x="820" dy="16">Someone is skimming the joint account.</tspan>
+                    </text>
+
+                    <line x1="1030" y1="200" x2="1030" y2="540" class="cl-edge" />
+                    <text class="cl-edge__label" text-anchor="start" x="1155" y="350">
+                        <tspan x="1155" dy="0">Mother and daughter.</tspan>
+                        <tspan x="1155" dy="16">Mom checks the iPad. Girl knows.</tspan>
+                    </text>
+
+                    <line x1="1030" y1="540" x2="1260" y2="860" class="cl-edge" />
+                    <text class="cl-edge__label" text-anchor="end" x="990" y="720">
+                        <tspan x="990" dy="0">Two girls, one thread.</tspan>
+                        <tspan x="990" dy="16">Neither parent has seen it.</tspan>
+                    </text>
+
+                    <line x1="195" y1="200" x2="195" y2="540" class="cl-edge cl-edge--thick" />
+                    <text class="cl-edge__label" text-anchor="start" x="315" y="350">
+                        <tspan x="315" dy="0">Married.</tspan>
+                        <tspan x="315" dy="16">He said one hour. She packed for two.</tspan>
+                    </text>
+
+                    <line x1="195" y1="540" x2="610" y2="860" class="cl-edge" />
+                    <text class="cl-edge__label" text-anchor="middle" x="402" y="760">
+                        <tspan x="402" dy="0">Old coworkers.</tspan>
+                        <tspan x="402" dy="16">The shared drive is still open.</tspan>
+                    </text>
+
+                    <line x1="610" y1="860" x2="610" y2="200" class="cl-edge cl-edge--dashed" />
+                    <text class="cl-edge__label" text-anchor="start" x="625" y="490">
+                        <tspan x="625" dy="0">Unpaid invoice from last spring.</tspan>
+                        <tspan x="625" dy="16">Still folded in the single parent's bag.</tspan>
+                    </text>
+
+                    <!-- ACTIVE BEAT: Scene 01 · Single Parent → Host Girl -->
+                    <line x1="610" y1="860" x2="1030" y2="200" class="cl-edge cl-edge--active" marker-end="url(#arrow-blood)" />
+                    <text class="cl-edge__label cl-edge__label--active" text-anchor="middle" x="820" y="505">
+                        <tspan x="820" dy="0">SCENE 1 BEAT</tspan>
+                        <tspan x="820" dy="14">at the kitchen island</tspan>
+                    </text>
+
+                </g>
+
+                <g class="cl-nodes">
+
+                    <g class="cl-node" transform="translate(610, 200)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">HOST GUY</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">married to Host Girl</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">get the single parent out</text>
+                    </g>
+
+                    <g class="cl-node" transform="translate(1030, 200)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">HOST GIRL</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">married to Host Guy</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">keep both girls on the couch</text>
+                    </g>
+
+                    <g class="cl-node" transform="translate(1030, 540)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">DAUGHTER</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">early teen, couch, iPad</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">delete the thread</text>
+                    </g>
+
+                    <g class="cl-node" transform="translate(1260, 860)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">OTHER GIRL</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">early teen, couch, iPad</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">hide what they are watching</text>
+                    </g>
+
+                    <g class="cl-node" transform="translate(195, 200)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">VISITING WOMAN</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">old friend of the hosts</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">find out why he came here</text>
+                    </g>
+
+                    <g class="cl-node" transform="translate(195, 540)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">VISITING MAN</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">her husband</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">keep the old job out of it</text>
+                    </g>
+
+                    <g class="cl-node" transform="translate(610, 860)">
+                        <rect x="-115" y="-55" width="230" height="110" class="cl-node__box" rx="2" ry="2" />
+                        <text x="0" y="-22" class="cl-node__name" text-anchor="middle">SINGLE PARENT</text>
+                        <text x="0" y="0" class="cl-node__role" text-anchor="middle">here with Other Girl</text>
+                        <text x="0" y="28" class="cl-node__need" text-anchor="middle">get paid tonight</text>
+                    </g>
+
+                    <g class="cl-node cl-node--dog" transform="translate(270, 860)">
+                        <rect x="-90" y="-40" width="180" height="80" class="cl-node__box cl-node__box--dog" rx="2" ry="2" />
+                        <text x="0" y="-12" class="cl-node__name" text-anchor="middle">DOG</text>
+                        <text x="0" y="14" class="cl-node__need" text-anchor="middle">food on the floor</text>
+                    </g>
+
+                    <text x="270" y="940" class="cl-tree-label" text-anchor="middle">&#9733; under the tree</text>
+
+                </g>
+
+            </svg>
+
+            <p class="cl-diagram__legend"><strong>Legend.</strong> Thicker line = married-couple spine. Dashed line = relationship nobody at the party has acknowledged yet. Blood-red arrow = currently playing scene beat (points at who is being approached). Each node shows the character's name, role, and current need.</p>
+
+        </section>
+
+        <!--
+            Scene narrative. Opening prose that sets the room and the beat.
+        -->
+        <section class="cl-scene" aria-label="Scene narrative">
+            <div class="cl-scene__narrative">
+                <p>Christmas Eve. The kitchen island is covered in half-chopped celery and a cutting board that Host Girl has been attacking like it owes her money. The playlist loops "Last Christmas" for the fourth time and she kills the speaker with one finger. Through the open wall, the two girls are on the living room couch, TV flickering, iPads glowing, thumbs moving, not looking up. The dog's head pops out from under the tree.</p>
+
+                <p>Single Parent leans on the island, close enough to talk low. <em>"We need to talk about what you still owe me."</em></p>
+
+                <p>Host Girl's hands stop. The wine bottle sits between them.</p>
+            </div>
+
+            <!--
+                Three branching option cards (A/B/C).
+                White die = favorable to Host Girl.
+                Black die = unfavorable (she pays).
+                Black die + hook = unfavorable AND plants something for later.
+            -->
+            <div class="cl-scene__options">
+
+                <article class="cl-option cl-option--white">
+                    <header class="cl-option__header">
+                        <span class="cl-option__letter">A</span>
+                        <span class="cl-option__dice" aria-label="white die">&#9675;</span>
+                        <h4 class="cl-option__title">The deflection</h4>
+                    </header>
+                    <p class="cl-option__body">Host Girl slides a glass across the granite. <em>"Not here. Not tonight. Tomorrow, I swear."</em> Single Parent holds her stare, then takes the glass. The girls never look up.</p>
+                    <p class="cl-option__cost"><strong>White die.</strong> Host Girl gets what she wants. The conversation stalls.</p>
+                </article>
+
+                <article class="cl-option cl-option--black">
+                    <header class="cl-option__header">
+                        <span class="cl-option__letter">B</span>
+                        <span class="cl-option__dice" aria-label="black die">&#9679;</span>
+                        <h4 class="cl-option__title">The confession</h4>
+                    </header>
+                    <p class="cl-option__body">Host Girl says, <em>"I don't have it. I moved it. I'm sorry."</em> Single Parent goes quiet, glances at the girls on the couch, and says nothing at all. That's worse than yelling.</p>
+                    <p class="cl-option__cost"><strong>Black die.</strong> She loses ground. Single Parent's silence is the cost.</p>
+                </article>
+
+                <article class="cl-option cl-option--black cl-option--hook">
+                    <header class="cl-option__header">
+                        <span class="cl-option__letter">C</span>
+                        <span class="cl-option__dice" aria-label="black die with hook">&#9679;</span>
+                        <h4 class="cl-option__title">The lie that almost works</h4>
+                    </header>
+                    <p class="cl-option__body">Host Girl laughs, says the invoice was already handled, and reaches for the iPad on the counter like she's checking a recipe. Single Parent watches her fingers. Doesn't buy it, but lets it go for now.</p>
+                    <p class="cl-option__cost"><strong>Black die, with a hook.</strong> The iPad moment plants something Single Parent noticed.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Back-to-hub nav at the foot of the scene. -->
+        <nav class="cl-back-nav" aria-label="Back to An Oxnard Christmas">
+            <a href="main.html">&lt; Back to An Oxnard Christmas</a>
+        </nav>
+
+    </main>
+
+    <footer class="footer" aria-label="Site footer">
+        <p class="footer__satire"><strong>Disclaimer:</strong> This publication is a work of satire and parody. All persons, characters, teams, production companies, films, titles, and quotations depicted herein are fictitious or are used in a fictionalized, parodic manner for the purposes of commentary and humor. Names have been invented or altered; any resemblance to actual persons, living or dead, or to actual companies, teams, films, or events is coincidental or is intended as protected parody and commentary. Any references to real festivals, competitions, or organizations are nominative, used for identification and commentary only, and imply no affiliation with, sponsorship by, or endorsement from those entities. Nothing herein is a statement of fact about any real person or entity.</p>
+        <p class="footer__copyright">&copy; Fat Happy Baby Productions</p>
+        <ul class="footer__links">
+            <li><a href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">YOUTUBE</a></li>
+            <li><a href="https://www.instagram.com/Fat_Happy_Baby_Productions/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+            <li><a href="mailto:fathappybaby112@gmail.com">EMAIL</a></li>
+            <li><a href="https://linktr.ee/FatHappyBabyProductions" target="_blank" rel="noopener">LINKTREE</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>

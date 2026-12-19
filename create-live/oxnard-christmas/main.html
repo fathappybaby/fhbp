@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FHBP Creates Live — the Fargo Engine v001. An Oxnard Christmas: the setup, the cast, the objects, the locations, and the scenes as they ship.">
+    <title>An Oxnard Christmas &middot; FHBP Creates Live</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=Rubik+Mono+One&display=swap" rel="stylesheet">
+
+    <!--
+        MAIN / HUB page for An Oxnard Christmas.
+        Carries the game's static reference material (the setup — what
+        this is, the set, the objects on the board, the locations) and
+        a Scenes index that links out to each scene page.
+
+        The character-network diagram lives on the scene pages, not here,
+        because its red "active beat" edge is scene-specific.
+
+        Sibling scene pages:
+          - scene1-v1.html (Scene 1 · The Kitchen Island · v1)
+    -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar" aria-label="Site top bar">
+        <div class="topbar__left">
+            <a class="topbar__brand" href="../../index.html">FHBP</a>
+            <p class="topbar__tagline">WE MAKE INDIE FILMS</p>
+        </div>
+        <ul class="topbar__links">
+            <li><a href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">YOUTUBE</a></li>
+            <li><a href="https://www.instagram.com/Fat_Happy_Baby_Productions/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+            <li><a href="mailto:fathappybaby112@gmail.com">EMAIL</a></li>
+            <li><a href="https://linktr.ee/FatHappyBabyProductions" target="_blank" rel="noopener">LINKTREE</a></li>
+        </ul>
+    </header>
+
+    <main class="cl-main">
+
+        <p class="cl-meta">FHBP Creates Live &middot; The Fargo Engine &middot; v001 &middot; December 19, 2026</p>
+
+        <section class="cl-hero" aria-label="Current entry">
+            <h1 class="cl-hero__title">An Oxnard Christmas</h1>
+            <p class="cl-hero__logline">Christmas in Oxnard. One stucco house. Eight people. Everyone needs the night to end a specific way. The dog waits for food to drop.</p>
+        </section>
+
+        <section class="cl-what" aria-label="What this is">
+            <p class="cl-what__label">What this is</p>
+            <p class="cl-what__body"><em>A creative role-playing game for fleshing out a movie script. Each entry is a single game. Eight characters, their relationships, their individual needs, the objects and locations they will fight over. The script falls out of the network when the needs collide. The Fargo Engine turns a diagram into a scene.</em></p>
+        </section>
+
+        <!--
+            Scenes index. Each item links to the latest version of that
+            scene page. The number, the title, and the version date are
+            the load-bearing ID; the summary line is a short one-line
+            orientation that avoids spoiling which branch played.
+        -->
+        <section class="cl-scenes-index" aria-label="Scenes">
+            <h3 class="cl-detail__heading">Scenes</h3>
+            <ul class="cl-scenes-list">
+                <li class="cl-scenes-list__item">
+                    <a class="cl-scenes-list__link" href="scene1-v1.html">
+                        <span class="cl-scenes-list__num">Scene 01</span>
+                        <span class="cl-scenes-list__title">The Kitchen Island</span>
+                        <span class="cl-scenes-list__version">v1 &middot; Dec. 19, 2026</span>
+                        <span class="cl-scenes-list__arrow" aria-hidden="true">&gt;</span>
+                    </a>
+                    <p class="cl-scenes-list__summary">Christmas Eve. Single Parent leans on the island and asks Host Girl about the unpaid invoice. Three ways the beat can play, two of them black.</p>
+                </li>
+                <!-- Future scenes land here, one li per scene, latest version linked. -->
+            </ul>
+        </section>
+
+        <section class="cl-detail cl-detail--set" aria-label="Set">
+            <h3 class="cl-detail__heading">The set</h3>
+            <p class="cl-detail__body">Stucco house, clay tile roof, two living rooms, man cave, kitchen island with the dish sink, art on the walls, upstairs. Christmas tree up, crafting table buried in ribbon and glitter, same playlist looping. Rain on the tiles. The two girls are on the couch in the living room with the TV on, iPads in their laps the whole time.</p>
+        </section>
+
+        <section class="cl-detail" aria-label="Objects">
+            <h3 class="cl-detail__heading">Objects on the board</h3>
+            <ul class="cl-detail__list">
+                <li>The joint account statement, printed, folded in a drawer.</li>
+                <li>Daughter's iPad (the thread is still open).</li>
+                <li>Other Girl's iPad (different thread, same problem).</li>
+                <li>Unpaid invoice from last spring, still in the single parent's bag.</li>
+                <li>Visiting husband's phone with the "one hour" text still on screen.</li>
+                <li>Key to the man cave mini-fridge where the good stuff is.</li>
+                <li>Dog's favorite toy under the tree.</li>
+                <li>The remote that controls both the TV and the speaker.</li>
+            </ul>
+        </section>
+
+        <section class="cl-detail" aria-label="Locations">
+            <h3 class="cl-detail__heading">Locations in the house</h3>
+            <ul class="cl-detail__list">
+                <li>Living room couch (both girls, iPads, TV on)</li>
+                <li>Kitchen island by the dish sink</li>
+                <li>Man cave</li>
+                <li>Upstairs hallway</li>
+                <li>Crafting table</li>
+                <li>Front porch under the clay-tile overhang</li>
+                <li>Under the Christmas tree</li>
+                <li>Second living room (empty, football still on)</li>
+            </ul>
+        </section>
+
+        <section class="cl-changelog" aria-label="Version log">
+            <h3 class="cl-detail__heading">Version log</h3>
+            <ul class="cl-detail__list">
+                <li><strong>v001 &middot; Dec. 19, 2026.</strong> First public cut. Split into a main hub (this page) plus one scene so far (<a href="scene1-v1.html">Scene 01 v1</a>). The character-network diagram now lives on the scene pages, with a blood-red active-beat edge per scene; the hub carries the setup.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer" aria-label="Site footer">
+        <p class="footer__satire"><strong>Disclaimer:</strong> This publication is a work of satire and parody. All persons, characters, teams, production companies, films, titles, and quotations depicted herein are fictitious or are used in a fictionalized, parodic manner for the purposes of commentary and humor. Names have been invented or altered; any resemblance to actual persons, living or dead, or to actual companies, teams, films, or events is coincidental or is intended as protected parody and commentary. Any references to real festivals, competitions, or organizations are nominative, used for identification and commentary only, and imply no affiliation with, sponsorship by, or endorsement from those entities. Nothing herein is a statement of fact about any real person or entity.</p>
+        <p class="footer__copyright">&copy; Fat Happy Baby Productions</p>
+        <ul class="footer__links">
+            <li><a href="https://www.youtube.com/@FatHappyBabyProductions" target="_blank" rel="noopener">YOUTUBE</a></li>
+            <li><a href="https://www.instagram.com/Fat_Happy_Baby_Productions/" target="_blank" rel="noopener">INSTAGRAM</a></li>
+            <li><a href="mailto:fathappybaby112@gmail.com">EMAIL</a></li>
+            <li><a href="https://linktr.ee/FatHappyBabyProductions" target="_blank" rel="noopener">LINKTREE</a></li>
+        </ul>
+    </footer>
+
+</body>
+</html>

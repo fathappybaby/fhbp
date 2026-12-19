@@ -1,0 +1,689 @@
+/*
+    FHBP Creates Live · The Fargo Engine · v001
+    Working-draft stylesheet.
+
+    Inherits the FHBP site tokens (colors, fonts, padding) so the Create Live
+    section reads as the same publication as the home page and the issues.
+    Stands alone so this page can be previewed from the working folder before
+    promotion. Once promoted, this file either stays here as a per-page
+    stylesheet or gets merged into the shared landing.css.
+*/
+
+/* ------------------------------------------------------------------
+   Design tokens — mirror of the shared site palette + typography.
+   ------------------------------------------------------------------ */
+:root {
+    --bg: #F2F2F2;
+    --ink: #101010;
+    --rule: #e1e1e1;
+    --mute: #808080;
+    --accent: #0099ff;
+    --blood: #8b0a0a;
+
+    --font-pixel: "Rubik Mono One", monospace;
+    --font-mono: "IBM Plex Mono", monospace;
+
+    --pad-x: 2rem;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-weight: 400;
+    line-height: 1.55;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 120ms ease;
+}
+a:hover,
+a:focus {
+    color: var(--accent);
+}
+
+/* ------------------------------------------------------------------
+   Topbar — mirror of the shared FHBP topbar.
+   ------------------------------------------------------------------ */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem var(--pad-x);
+    border-bottom: 1px solid var(--ink);
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.topbar__left {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.topbar__brand {
+    font-family: var(--font-pixel);
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    color: var(--ink);
+}
+.topbar__tagline {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    color: var(--mute);
+    text-transform: uppercase;
+    margin: 0;
+}
+.topbar__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------
+   Small meta line sitting above the hero. Subdued; the hero leads.
+   ------------------------------------------------------------------ */
+.cl-meta {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--mute);
+    text-align: center;
+    margin: 0 0 1.5rem;
+}
+/* On a scene page the .cl-meta line wraps a back-link to the hub. */
+.cl-meta__back {
+    color: inherit;
+    text-decoration: none;
+}
+.cl-meta__back:hover,
+.cl-meta__back:focus {
+    color: var(--accent);
+}
+
+/* ------------------------------------------------------------------
+   Scenes index (lives on the hub). Each entry links to the latest
+   version of that scene. The row carries the scene number, title,
+   version/date, a chevron, and a one-line summary below.
+   ------------------------------------------------------------------ */
+.cl-scenes-index {
+    margin: 2.5rem 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule);
+}
+.cl-scenes-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.cl-scenes-list__item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--rule);
+}
+.cl-scenes-list__item:last-child {
+    border-bottom: none;
+}
+.cl-scenes-list__link {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: baseline;
+    gap: 1.25rem;
+    padding: 0.25rem 0;
+    text-decoration: none;
+    color: var(--ink);
+}
+.cl-scenes-list__link:hover .cl-scenes-list__title,
+.cl-scenes-list__link:hover .cl-scenes-list__arrow,
+.cl-scenes-list__link:focus .cl-scenes-list__title,
+.cl-scenes-list__link:focus .cl-scenes-list__arrow {
+    color: var(--accent);
+}
+.cl-scenes-list__num {
+    font-family: var(--font-pixel);
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mute);
+}
+.cl-scenes-list__title {
+    font-family: var(--font-pixel);
+    font-size: 1.1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+}
+.cl-scenes-list__version {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--mute);
+}
+.cl-scenes-list__arrow {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    color: var(--mute);
+}
+.cl-scenes-list__summary {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--ink);
+    margin: 0.5rem 0 0;
+    max-width: 48rem;
+}
+@media (max-width: 720px) {
+    .cl-scenes-list__link {
+        grid-template-columns: auto 1fr auto;
+        row-gap: 0.4rem;
+    }
+    .cl-scenes-list__version {
+        grid-column: 2 / span 2;
+    }
+}
+
+/* ------------------------------------------------------------------
+   Scene header (lives at the top of each scene page, under the hero).
+   Carries the scene number + version + title + frame line. Visually
+   separate from the hub hero so readers know they are on a scene page.
+   ------------------------------------------------------------------ */
+.cl-scene-header {
+    margin: 0 0 2.5rem;
+    padding-top: 0;
+    text-align: center;
+}
+.cl-scene-header__eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 0 0 0.5rem;
+}
+.cl-scene-header__title {
+    font-family: var(--font-pixel);
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    line-height: 1.15;
+    margin: 0 0 0.75rem;
+}
+.cl-scene-header__frame {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 0;
+}
+
+/* ------------------------------------------------------------------
+   Back-nav at the foot of a scene page. Hub-return link.
+   ------------------------------------------------------------------ */
+.cl-back-nav {
+    margin: 3rem 0 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.cl-back-nav a {
+    color: var(--mute);
+}
+.cl-back-nav a:hover,
+.cl-back-nav a:focus {
+    color: var(--accent);
+}
+
+/* ------------------------------------------------------------------
+   Create Live masthead band — identifies the section.
+   (Retained class rules unused after hero promotion; kept harmless.)
+   ------------------------------------------------------------------ */
+.cl-masthead {
+    padding: 3rem var(--pad-x) 2rem;
+    border-bottom: 1px solid var(--ink);
+    text-align: center;
+}
+.cl-masthead__eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 0 0 0.75rem;
+}
+.cl-masthead__title {
+    font-family: var(--font-pixel);
+    font-size: clamp(1.75rem, 4.5vw, 3rem);
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    margin: 0 0 0.75rem;
+    text-transform: uppercase;
+}
+.cl-masthead__meta {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: var(--mute);
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* ------------------------------------------------------------------
+   Main column — Create Live content stacks vertically.
+   ------------------------------------------------------------------ */
+.cl-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem var(--pad-x);
+}
+
+/* Hero block: entry title + logline. Now the top of the page. */
+.cl-hero {
+    margin-bottom: 3rem;
+    text-align: center;
+}
+.cl-hero__title {
+    font-family: var(--font-pixel);
+    font-size: clamp(1.75rem, 4.5vw, 3rem);
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    margin: 0 0 1.5rem;
+    text-transform: uppercase;
+}
+.cl-hero__logline {
+    font-family: var(--font-mono);
+    font-size: clamp(1rem, 1.8vw, 1.15rem);
+    font-weight: 500;
+    line-height: 1.55;
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+/* What-this-is band: italic framing paragraph */
+.cl-what {
+    margin: 0 auto 3.5rem;
+    max-width: 48rem;
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    text-align: center;
+}
+.cl-what__label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 0 0 0.75rem;
+}
+.cl-what__body {
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--ink);
+    margin: 0;
+}
+
+/* ------------------------------------------------------------------
+   Diagram band — SVG character network.
+   ------------------------------------------------------------------ */
+.cl-diagram {
+    margin: 0 auto 3rem;
+    padding: 1.5rem 0;
+}
+.cl-diagram__svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    background: var(--bg);
+    border: 1px solid var(--rule);
+}
+.cl-diagram__legend {
+    margin: 1.25rem auto 0;
+    max-width: 48rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--mute);
+    text-align: center;
+    line-height: 1.6;
+}
+.cl-diagram__legend strong {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+/* SVG internals ----------------------------------------------------- */
+
+/* Edges (lines between nodes) */
+.cl-edge {
+    stroke: var(--ink);
+    stroke-width: 1.25;
+    fill: none;
+}
+.cl-edge--thick {
+    stroke-width: 2;
+}
+.cl-edge--dashed {
+    stroke-dasharray: 6 4;
+}
+/* Active beat — the currently playing scene's confrontation. Blood-red so
+   it reads against the muted-ink setup edges; arrowhead on the target end
+   shows who is approaching whom this scene. */
+.cl-edge--active {
+    stroke: var(--blood);
+    stroke-width: 2.5;
+    fill: none;
+}
+
+.cl-edge__label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 500;
+    fill: var(--mute);
+    letter-spacing: 0.02em;
+    paint-order: stroke;
+    stroke: var(--bg);
+    stroke-width: 4;
+    stroke-linejoin: round;
+}
+/* Active-beat label — pixel font, blood color, caps, larger letter-spacing
+   to echo the masthead type. Gets a stronger bg halo so it reads on top of
+   the diagonal line and any other diagram elements. */
+.cl-edge__label--active {
+    font-family: var(--font-pixel);
+    font-size: 10px;
+    fill: var(--blood);
+    letter-spacing: 0.1em;
+    stroke: var(--bg);
+    stroke-width: 5;
+}
+
+/* Nodes (character boxes) */
+.cl-node__box {
+    fill: var(--bg);
+    stroke: var(--ink);
+    stroke-width: 1.25;
+}
+.cl-node__box--dog {
+    fill: var(--bg);
+    stroke: var(--mute);
+    stroke-dasharray: 3 3;
+}
+.cl-node__name {
+    font-family: var(--font-pixel);
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    fill: var(--ink);
+    text-transform: uppercase;
+}
+.cl-node__role {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    font-style: italic;
+    fill: var(--mute);
+    letter-spacing: 0.01em;
+}
+.cl-node__need {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 500;
+    fill: var(--ink);
+}
+
+.cl-tree-label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    fill: var(--mute);
+}
+
+/* ------------------------------------------------------------------
+   Detail sections (Objects, Locations, Set, Version log).
+   ------------------------------------------------------------------ */
+.cl-detail {
+    margin: 2.5rem 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--rule);
+}
+.cl-detail__heading {
+    font-family: var(--font-pixel);
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 1rem;
+}
+.cl-detail__list {
+    margin: 0;
+    padding-left: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.75;
+}
+.cl-detail__list li {
+    margin-bottom: 0.25rem;
+}
+.cl-detail__body {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.75;
+    margin: 0;
+    max-width: 48rem;
+}
+.cl-detail--set .cl-detail__body {
+    color: var(--ink);
+}
+
+.cl-changelog {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--ink);
+}
+
+/* ------------------------------------------------------------------
+   Scene sections — narrative beats + branching option cards.
+   Each shipped scene gets one cl-scene block. Options are A/B/C cards
+   in a 3-column grid on wide screens, stacked on narrow.
+   ------------------------------------------------------------------ */
+.cl-scene {
+    margin: 3rem 0 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--ink);
+}
+.cl-scene__frame {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--mute);
+    margin: 0 0 1.5rem;
+}
+.cl-scene__narrative {
+    max-width: 48rem;
+    margin: 0 0 2rem;
+}
+.cl-scene__narrative p {
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin: 0 0 1rem;
+}
+.cl-scene__narrative p:last-child {
+    margin-bottom: 0;
+}
+
+/* Option grid — one card per branching choice */
+.cl-scene__options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 2rem;
+}
+@media (min-width: 900px) {
+    .cl-scene__options {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.cl-option {
+    border: 1px solid var(--ink);
+    background: var(--bg);
+    padding: 1.25rem 1.25rem 1rem;
+    display: flex;
+    flex-direction: column;
+}
+.cl-option__header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--rule);
+}
+.cl-option__letter {
+    font-family: var(--font-pixel);
+    font-size: 1.6rem;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    color: var(--ink);
+}
+.cl-option__dice {
+    font-size: 1.25rem;
+    line-height: 1;
+    color: var(--ink);
+}
+/* White-die glyph gets an ink stroke so an "open circle" character still
+   reads clearly against the bg. Black-die inherits the ink color. */
+.cl-option--white .cl-option__dice {
+    color: var(--ink);
+}
+.cl-option--black .cl-option__dice {
+    color: var(--ink);
+}
+.cl-option__title {
+    font-family: var(--font-pixel);
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin: 0;
+    flex: 1;
+    line-height: 1.3;
+}
+.cl-option__body {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    line-height: 1.65;
+    margin: 0 0 1rem;
+    flex: 1;
+}
+.cl-option__cost {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    line-height: 1.55;
+    color: var(--mute);
+    margin: 0;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule);
+}
+.cl-option__cost strong {
+    color: var(--ink);
+    font-weight: 700;
+}
+/* Hook variant — option that costs now AND plants something for later.
+   The "with a hook" line renders in blood so the lingering cost reads
+   differently from a flat loss. */
+.cl-option--hook .cl-option__cost {
+    color: var(--blood);
+}
+.cl-option--hook .cl-option__cost strong {
+    color: var(--blood);
+}
+
+/* ------------------------------------------------------------------
+   Footer — mirror of shared FHBP footer.
+   ------------------------------------------------------------------ */
+.footer {
+    border-top: 1px solid var(--ink);
+    padding: 2.5rem var(--pad-x);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.footer__satire {
+    order: 1;
+    flex: 0 0 100%;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.55;
+    color: var(--mute);
+    margin: 0 0 1.25rem;
+}
+.footer__satire strong {
+    color: var(--ink);
+    font-weight: 700;
+}
+.footer__copyright {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    color: var(--mute);
+    text-transform: uppercase;
+    margin: 0;
+}
+.footer__links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+/* ------------------------------------------------------------------
+   Narrow screens.
+   ------------------------------------------------------------------ */
+@media (max-width: 720px) {
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .topbar__links {
+        flex-wrap: wrap;
+    }
+    .cl-main {
+        padding: 2rem var(--pad-x);
+    }
+    .cl-edge__label,
+    .cl-node__name {
+        font-size: 10px;
+    }
+    .cl-node__role,
+    .cl-node__need {
+        font-size: 8.5px;
+    }
+}
