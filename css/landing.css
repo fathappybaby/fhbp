@@ -78,6 +78,60 @@ main { flex: 1; max-width: 960px; margin: 0 auto; width: 100%; padding: 2.5rem v
 .strip__titles a:hover { color: var(--accent); }
 .strip__all { font-size: 0.8rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-left: auto; }
 
+/* FHBP CREATES LIVE — section-break band between Films and Issues.
+   Punk-zine tone: flat deep-gray background (not full ink), flat
+   printers'-blue CTA (not the glowing site accent), underlined link
+   for the classic underlined-blue zine affordance. Whole band
+   clickable; eyebrow + body shift to the flat blue on hover. */
+.create-live-band {
+    background: #2f2f2f;
+    color: var(--bg);
+    padding: 2.5rem var(--pad-x);
+    margin: 0 0 4rem;
+    text-align: center;
+}
+.create-live-band__link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+.create-live-band__eyebrow {
+    font-family: var(--font-pixel);
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #b0b0b0;
+    margin: 0 0 1rem;
+}
+.create-live-band__body {
+    font-family: var(--font-mono);
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 56rem;
+    color: var(--bg);
+    margin: 0 auto 1.25rem;
+}
+.create-live-band__cta {
+    font-family: var(--font-pixel);
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--bg);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+    margin: 0;
+}
+.create-live-band__link:hover .create-live-band__eyebrow,
+.create-live-band__link:focus .create-live-band__eyebrow,
+.create-live-band__link:hover .create-live-band__body,
+.create-live-band__link:focus .create-live-band__body,
+.create-live-band__link:hover .create-live-band__cta,
+.create-live-band__link:focus .create-live-band__cta {
+    color: #3d6ea5;
+}
+
 /* THE CRY ROOM */
 .section-name { font-family: var(--font-pixel); font-size: clamp(1.3rem, 3.5vw, 1.8rem); margin-bottom: 56px; }
 .cry__sub { font-size: 0.95rem; color: var(--mute); max-width: 60ch; margin-bottom: 3rem; }
